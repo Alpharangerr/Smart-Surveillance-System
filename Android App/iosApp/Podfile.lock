@@ -1,0 +1,16 @@
+PODS:
+  - MyCocoaPod (1.0)
+
+DEPENDENCIES:
+  - MyCocoaPod (from `../shared`)
+
+EXTERNAL SOURCES:
+  MyCocoaPod:
+    :path: "../shared"
+
+SPEC CHECKSUMS:
+  MyCocoaPod: 1b4644f9ee3a3cd625a635152ea75266c7cea00e
+
+PODFILE CHECKSUM: 1e60d0ae3ea0838b704956a35e5f05813bbb0c7f
+
+COCOAPODS: 1.16.2
